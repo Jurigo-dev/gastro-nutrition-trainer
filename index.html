@@ -1,10 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="sv">
 <head>
   <meta charset="UTF-8">
-  <title>Placeholder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>Gastro Nutrition Trainer</title>
 </head>
 <body>
-  <p>Placeholder</p>
+  <header>
+    <h1>Gastro‑Nutrition Trainer</h1>
+    <nav>
+      <button id="nav-flash">Snabbkort</button>
+      <button id="nav-quiz">Quiz</button>
+      <button id="nav-sort">Sortera</button>
+      <button id="nav-boss">Boss‑battle</button>
+      <button id="nav-progress">Framsteg</button>
+      <button id="nav-about">Om</button>
+    </nav>
+  </header>
+  <main>
+    <!-- Flashcards view -->
+    <section id="flash-view" class="view hidden">
+      <div id="flash-card" class="card"></div>
+      <button id="flash-show">Visa svar</button>
+      <div id="flash-actions" class="hidden">
+        <button id="flash-hard" class="bad">Svårt</button>
+        <button id="flash-easy" class="good">Kom ihåg</button>
+      </div>
+      <p id="flash-info"></p>
+    </section>
+    <!-- Quiz view -->
+    <section id="quiz-view" class="view hidden">
+      <div id="quiz-question" class="card"></div>
+      <div id="quiz-options" class="options"></div>
+      <p id="quiz-feedback"></p>
+      <button id="quiz-next">Nästa</button>
+    </section>
+    <!-- Sort view -->
+    <section id="sort-view" class="view hidden">
+      <p>Dra varje kort till rätt kategori.</p>
+      <div id="sort-zones" class="zones"></div>
+      <div id="sort-cards" class="draggables"></div>
+      <button id="sort-check">Kontrollera</button>
+      <p id="sort-result"></p>
+    </section>
+    <!-- Boss battle view -->
+    <section id="boss-view" class="view hidden">
+      <p id="boss-timer">60</p>
+      <div id="boss-question" class="card"></div>
+      <div id="boss-options" class="options"></div>
+      <p id="boss-score"></p>
+      <button id="boss-start">Starta</button>
+    </section>
+    <!-- Progress view -->
+    <section id="progress-view" class="view hidden">
+      <h2>Framsteg</h2>
+      <div id="progress-stats"></div>
+    </section>
+    <!-- About view -->
+    <section id="about-view" class="view hidden">
+      <h2>Snabbguide</h2>
+      <pre id="about-text"></pre>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Gastro‑Nutrition Trainer</p>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    // register service worker if supported
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('sw.js');
+      });
+    }
+  </script>
 </body>
 </html>

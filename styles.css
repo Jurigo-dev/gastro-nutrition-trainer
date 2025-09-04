@@ -1,0 +1,153 @@
+/* Base styles for Gastro Nutrition Trainer */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  color: #333;
+}
+header {
+  background: #4caf50;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+nav {
+  margin-top: 1rem;
+}
+nav button {
+  margin: 0.2rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  background: #fff;
+  color: #4caf50;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+nav button.active {
+  background: #81c784;
+  color: #fff;
+}
+main {
+  padding: 1rem;
+}
+/* Utility class to hide elements */
+.hidden {
+  display: none !important;
+}
+
+/* Hide entire views by default via hidden class */
+.view.hidden {
+  display: none;
+}
+.card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  min-height: 80px;
+  white-space: pre-line;
+}
+.options button {
+  display: block;
+  width: 100%;
+  margin: 0.3rem 0;
+  padding: 0.6rem;
+  background: #e8f5e9;
+  border: 1px solid #4caf50;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.options button.correct {
+  background: #a5d6a7;
+}
+.options button.incorrect {
+  background: #ef9a9a;
+}
+#flash-actions button {
+  margin: 0.3rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#flash-actions .good {
+  background: #81c784;
+  color: #fff;
+}
+#flash-actions .bad {
+  background: #e57373;
+  color: #fff;
+}
+#quiz-next, #sort-check, #boss-start {
+  margin-top: 1rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: #4caf50;
+  color: #fff;
+  cursor: pointer;
+}
+/* Sort view */
+.zones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.zone {
+  flex: 1 1 calc(50% - 1rem);
+  min-height: 100px;
+  background: #fff;
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+.zone.over {
+  border-color: #4caf50;
+}
+.zone h3 {
+  margin-top: 0;
+  font-size: 1rem;
+}
+.draggables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.draggable {
+  background: #e8f5e9;
+  padding: 0.5rem;
+  border: 1px solid #4caf50;
+  border-radius: 4px;
+  cursor: grab;
+  width: calc(50% - 0.5rem);
+}
+.draggable.dragging {
+  opacity: 0.5;
+}
+/* Boss view */
+#boss-timer {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+#boss-score {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+footer {
+  text-align: center;
+  padding: 0.5rem;
+  color: #777;
+  font-size: 0.8rem;
+}

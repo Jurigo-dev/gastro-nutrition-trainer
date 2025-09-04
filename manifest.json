@@ -1,0 +1,10 @@
+{
+  "name": "Gastro‑Nutrition Trainer",
+  "short_name": "GastroTrainer",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8f8f8",
+  "theme_color": "#4caf50",
+  "description": "Ett minnes‑ och quizspel baserat på gastroenterologisk nutrition.",
+  "icons": []
+}
